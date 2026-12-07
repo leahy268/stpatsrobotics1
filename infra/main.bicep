@@ -8,7 +8,7 @@ param repositoryToken string
 param repositoryBranch string = 'main'
 param outputLocation string = 'dist'
 param appLocation string = 'client'
-param customDomainName string = 'stpatsrobotics1.info'
+param customDomainName string = 'spcmmirage.site'
 param customDomainValidationMethod string = 'dns-txt-token'
 param sku string = 'Standard'
 var normalizedBase = toLower(replace(baseName, '_', '-'))
