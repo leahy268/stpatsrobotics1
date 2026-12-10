@@ -56,7 +56,7 @@ const ContactSection = () => (
             </ul>
           </div>
           <p className="text-sm text-white/70">
-            Built with respect for Indigenous knowledge and a commitment to inclusive STEM pathways.
+            Committed to competing with respect and a devotion to building inclusive STEM pathways in Regional Queensland.
           </p>
         </div>
       </div>
