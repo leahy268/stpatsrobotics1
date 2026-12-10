@@ -47,7 +47,7 @@ const MiningSection = () => (
             href="https://stpatricks-fll.my.canva.site/mackayminingmuseum"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-stp-primary px-6 py-3 text-sm font-semibold text-white shadow transition hover:bg-stp-accent focus:outline-none focus:ring-2 focus:ring-stp-primary/50"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-stp-primary px-6 py-3 text-sm font-semibold text-white shadow transition hover:bg-stp-primary-dark focus:outline-none focus:ring-2 focus:ring-stp-primary/50"
           >
             Visit Museum
             <span aria-hidden>→</span>

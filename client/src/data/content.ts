@@ -92,7 +92,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Codes and constructs the robot so every mission run delivers high performance and reliability.",
     image: {
-      src: "/assets/team-maddox.jpg",
+      src: "/assets/maddoxyr10img.png",
       alt: "Maddox T working on the robot"
     }
   },
@@ -102,7 +102,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Oversees coordination, time management, and match strategy to keep the team operating smoothly.",
     image: {
-      src: "/assets/team-zachary.jpg",
+      src: "/assets/zachyr10img.png",
       alt: "Zachary L presenting project notes"
     }
   },
@@ -112,7 +112,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Drives the creative process, developing new solutions for team projects and presentations.",
     image: {
-      src: "/assets/team-logan.jpg",
+      src: "/assets/loganyr10img.png",
       alt: "Logan S showcasing a prototype"
     }
   },
@@ -122,7 +122,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Provides research and design expertise that refines the team's presentations and supporting materials.",
     image: {
-      src: "/assets/team-elessa.jpg",
+      src: "/assets/elessayr10img.png",
       alt: "Elessa S preparing presentation boards"
     }
   },
@@ -142,7 +142,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Focuses on navigation and obstacle challenges, ensuring the robot handles every course with precision.",
     image: {
-      src: "/assets/team-kyan.jpg",
+      src: "/assets/kyanyr10img.png",
       alt: "Kyan W aligning course elements"
     }
   },
@@ -152,7 +152,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Provides essential assistance and motivation that keeps the team energised throughout competition days.",
     image: {
-      src: "/assets/team-elijah.jpg",
+      src: "/assets/eliyr10img.png",
       alt: "Elijah J supporting team prep"
     }
   }

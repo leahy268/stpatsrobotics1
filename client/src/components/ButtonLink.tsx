@@ -15,7 +15,7 @@ const variantClasses: Record<Required<ButtonLinkProps>["variant"], string> = {
   primary:
     "bg-gradient-to-r from-stp-primary-dark via-stp-primary to-stp-primary-light text-white shadow-lg shadow-stp-primary-dark/30 hover:from-stp-primary-dark hover:via-stp-primary-dark hover:to-stp-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stp-accent",
   secondary:
-    "border-2 border-white/70 text-white/80 hover:border-white hover:text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stp-accent"
+    "border-2 border-stp-primary-light bg-stp-primary text-white shadow-lg shadow-stp-primary-dark/30 hover:bg-stp-primary-dark hover:border-stp-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stp-accent"
 };
 
 const ButtonLink = ({ to, children, variant = "primary", external }: ButtonLinkProps) => {
