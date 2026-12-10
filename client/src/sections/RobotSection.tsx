@@ -2,9 +2,9 @@ import SectionHeading from "../components/SectionHeading";
 import { robotOverview } from "../data/content";
 
 const RobotSection = () => (
-  <section id="robot" className="bg-stp-cream">
+  <section id="robot" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading eyebrow="The Robot" title={robotOverview.title} description={robotOverview.summary} />
+      <SectionHeading tone="light" eyebrow="The Robot" title={robotOverview.title} description={robotOverview.summary} />
       <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {robotOverview.sections.map((item) => (
           <div

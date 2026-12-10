@@ -3,9 +3,9 @@ import SectionHeading from "../components/SectionHeading";
 import { miningInsights } from "../data/content";
 
 const MiningSection = () => (
-  <section id="mining" className="bg-stp-light">
+  <section id="mining" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Indigenous Mining"
         title="Learning from the past for our future"
         description="Our project celebrates Indigenous Australian custodianship, connecting geology, culture, and future-facing STEM."

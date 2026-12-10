@@ -4,9 +4,11 @@ import { heroContent } from "../data/content";
 const HeroSection = () => {
   const { eyebrow, title, highlight, description, primaryCta, secondaryCta } = heroContent;
   const accentImages = [
-    { src: "/assets/mining-crater.jpg", alt: "Aerial view of an ochre mining crater" },
-    { src: "/assets/mining-underground.jpg", alt: "Historic underground mining cavern" }
+    { src: "/assets/hero-circle-team.jpg", alt: "The SPCM Mirage team with their trophy", fit: "object-cover" },
+    { src: "/assets/hero-circle-robot.jpg", alt: "Team members running the robot on the mission table", fit: "object-cover" },
+    { src: "/assets/hero-circle-logo.svg", alt: "St Patrick's College Mackay logo", fit: "object-contain p-5" }
   ];
+  const offsets = ["-translate-x-10", "translate-x-8", "-translate-x-6"];
 
   return (
     <section
@@ -38,15 +40,15 @@ const HeroSection = () => {
         </div>
         <div className="flex-1" data-reveal>
           <div className="relative mx-auto hidden max-w-xl justify-end lg:flex">
-            <div className="relative flex flex-col items-center gap-14 pr-6">
+            <div className="relative flex flex-col items-center gap-10 pr-6">
               {accentImages.map((item, index) => (
                 <figure
                   key={item.src}
-                  className={`relative h-40 w-40 overflow-hidden rounded-full border-[8px] border-stp-cream bg-stp-cream/60 shadow-xl shadow-stp-dark/40 transition-transform ${
-                    index === 0 ? "-translate-x-10" : "translate-x-8"
+                  className={`relative h-40 w-40 overflow-hidden rounded-full border-[8px] border-stp-cream bg-white shadow-xl shadow-stp-dark/40 transition-transform ${
+                    offsets[index]
                   }`}
                 >
-                  <img src={item.src} alt={item.alt} className="h-full w-full object-cover" loading="lazy" />
+                  <img src={item.src} alt={item.alt} className={`h-full w-full ${item.fit}`} loading="lazy" />
                   <figcaption className="sr-only">{item.alt}</figcaption>
                   <div className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-tr from-stp-accent/15 via-transparent to-stp-navy/20" />
                 </figure>

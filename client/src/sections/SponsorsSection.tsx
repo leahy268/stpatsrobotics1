@@ -2,9 +2,9 @@ import SectionHeading from "../components/SectionHeading";
 import { sponsors } from "../data/content";
 
 const SponsorsSection = () => (
-  <section id="sponsors" className="bg-stp-cream">
+  <section id="sponsors" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Sponsors"
         title="Partners who power our success"
         description="Local industry, education, and community leaders invest in SPCM Mirage so we can prototype faster, travel further, and inspire more students to pursue STEM."

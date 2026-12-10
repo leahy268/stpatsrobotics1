@@ -13,9 +13,9 @@ const config: Config = {
         "stp-secondary-dark": "#0a3261",
         "stp-accent": "#f4c430", // gold accent
         "stp-accent-dark": "#c9961a",
-        "stp-navy": "#0b1f4a",
-        "stp-navy-light": "#14306b",
-        "stp-navy-deep": "#060f26",
+        "stp-navy": "#07142f",
+        "stp-navy-light": "#0d2150",
+        "stp-navy-deep": "#030a1a",
         "stp-cream": "#fdf7ed",
         "stp-light": "#f5f1e6",
         "stp-dark": "#111827",

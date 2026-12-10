@@ -40,7 +40,7 @@ const TrailSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden bg-[linear-gradient(to_bottom,#0b1f4a_0%,#0a1a3d_60%,#060f26_100%)] py-24"
+      className="relative overflow-hidden bg-[linear-gradient(to_bottom,#07142f_0%,#050e22_60%,#030a1a_100%)] py-24"
       aria-label="Our journey"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0">

@@ -3,12 +3,12 @@ import SectionHeading from "../components/SectionHeading";
 import { pastSeasons } from "../data/content";
 
 const PastSeasonsSection = () => (
-  <section id="past-seasons" className="bg-stp-cream">
+  <section id="past-seasons" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Team History"
-        title="Past Seasons"
-        description="A recap of the FIRST LEGO League seasons SPCM Mirage has competed in, and the projects that came out of each one."
+        title="Our History"
+        description="A recap of the FIRST LEGO League seasons SPCM Mirage has competed in, the projects that came out of each one, and the other STEM activities we have been part of."
       />
       <div className="mt-16 space-y-10">
         {pastSeasons.map((season) => (

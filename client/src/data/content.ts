@@ -9,7 +9,7 @@ export const navLinks: NavLink[] = [
   { id: "team", label: "Our Team", to: "/team" },
   { id: "innovation", label: "2026 Innovation", to: "/innovation" },
   { id: "robot", label: "Our Robot", to: "/robot" },
-  { id: "past-seasons", label: "Past Seasons", to: "/past-seasons" },
+  { id: "past-seasons", label: "Our History", to: "/past-seasons" },
   { id: "sponsors", label: "Our Sponsors", to: "/sponsors" },
   { id: "about", label: "About St Patrick's", to: "/about" },
   { id: "contact", label: "Contact Us", to: "/contact" }
@@ -309,6 +309,19 @@ export const pastSeasons: PastSeason[] = [
     gallery: [
       { src: "/assets/innovation-1.jpg", alt: "Team competing at the 2025 regional robotics competition in Mackay" },
       { src: "/assets/innovation-2.jpg", alt: "Team photo at the 2025 regional robotics competition in Mackay" }
+    ]
+  },
+  {
+    year: "Beyond FLL",
+    title: "Other STEM Projects",
+    theme: "Hydraulics and STEM Challenges",
+    summary:
+      "Whilst working hard on First Lego League, members were also involved in other STEM projects like the Hydraulics program hosted at Whitsunday Anglican School.",
+    gallery: [
+      { src: "/assets/history-hydraulics.jpg", alt: "Three team members building a hydraulic arm at the Hydraulics program" },
+      { src: "/assets/history-stem-1.jpg", alt: "Team member holding trophies from the Whitsunday STEM Challenge" },
+      { src: "/assets/history-stem-2.jpg", alt: "Team member with a trophy and the Spirit Award from the Mackay Junior Robotics Competition" },
+      { src: "/assets/history-stem-3.jpg", alt: "Team member with a medal and the Spirit Award trophy" }
     ]
   }
 ];
