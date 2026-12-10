@@ -453,6 +453,10 @@ export const contactInfo: ContactInfo = {
   address: "St Patrick's College Mackay, 2 Gregory Street, Mackay QLD 4740",
   socials: [
     {
+      label: "Instagram @spcmmirage",
+      href: "https://www.instagram.com/spcmmirage/"
+    },
+    {
       label: "St Patrick's College Mackay",
       href: "https://www.stpats.qld.edu.au/"
     },
