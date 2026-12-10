@@ -19,7 +19,7 @@ const AppLayout = () => {
   useReveal();
 
   return (
-    <div className="flex min-h-screen flex-col bg-stp-cream text-stp-dark">
+    <div className="flex min-h-screen flex-col bg-stp-navy text-stp-dark">
       <Navbar />
       <ScrollRestoration />
       <main className="flex-1">

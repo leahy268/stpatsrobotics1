@@ -30,9 +30,9 @@ const TeamSection = () => {
   );
 
   return (
-    <section id="team" className="bg-stp-light">
+    <section id="team" className="bg-stp-navy">
       <div className="mx-auto max-w-6xl px-6 py-24">
-        <SectionHeading
+        <SectionHeading tone="light"
           eyebrow="Our Team"
           title="People behind the missions"
           description="Formed in 2024, SPCM Mirage united for the current FIRST LEGO League season, qualifying for the Australian Nationals in Gladstone through collaborative design, programming, and research excellence."

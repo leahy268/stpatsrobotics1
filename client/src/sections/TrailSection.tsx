@@ -40,14 +40,14 @@ const TrailSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden bg-[linear-gradient(to_bottom,#fdf7ed_0%,#f5f1e6_16%,#3a4555_70%,#111827_100%)] py-24"
+      className="relative overflow-hidden bg-[linear-gradient(to_bottom,#07142f_0%,#050e22_60%,#030a1a_100%)] py-24"
       aria-label="Our journey"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0">
         {treeDots.map((dot) => (
           <span
             key={`tree-${dot.left}-${dot.top}`}
-            className="absolute h-2 w-2 rounded-full bg-stp-secondary/40"
+            className="absolute h-2 w-2 rounded-full bg-stp-accent/40"
             style={{ left: dot.left, top: dot.top }}
           />
         ))}
@@ -63,6 +63,7 @@ const TrailSection = () => {
       <div className="relative mx-auto max-w-5xl px-6">
         <SectionHeading
           align="center"
+          tone="light"
           eyebrow="Our Journey"
           title="Follow the trail"
           description="Each stop expands on the people, projects, and partnerships behind SPCM Mirage."
@@ -74,7 +75,7 @@ const TrailSection = () => {
             aria-hidden
             className="absolute left-1/2 top-0 hidden -translate-x-1/2 -translate-y-full flex-col items-center gap-1 pb-3 lg:flex"
           >
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-stp-secondary">Start</span>
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-stp-accent">Start</span>
             <span className="h-3 w-3 rounded-full border-2 border-stp-cream bg-stp-secondary shadow-[0_0_8px_2px_rgba(15,76,146,0.5)]" />
           </div>
 

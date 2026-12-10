@@ -3,9 +3,9 @@ import SectionHeading from "../components/SectionHeading";
 import { miningInsights } from "../data/content";
 
 const MiningSection = () => (
-  <section id="mining" className="bg-stp-light">
+  <section id="mining" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Indigenous Mining"
         title="Learning from the past for our future"
         description="Our project celebrates Indigenous Australian custodianship, connecting geology, culture, and future-facing STEM."
@@ -47,7 +47,7 @@ const MiningSection = () => (
             href="https://stpatricks-fll.my.canva.site/mackayminingmuseum"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-stp-primary px-6 py-3 text-sm font-semibold text-white shadow transition hover:bg-stp-accent focus:outline-none focus:ring-2 focus:ring-stp-primary/50"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-stp-primary px-6 py-3 text-sm font-semibold text-white shadow transition hover:bg-stp-primary-dark focus:outline-none focus:ring-2 focus:ring-stp-primary/50"
           >
             Visit Museum
             <span aria-hidden>→</span>

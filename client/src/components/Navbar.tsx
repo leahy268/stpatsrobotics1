@@ -6,7 +6,7 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-stp-secondary-dark/40 bg-gradient-to-b from-stp-secondary via-stp-secondary to-stp-secondary-dark shadow-md backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-stp-primary-deep/60 bg-gradient-to-b from-stp-primary-light via-stp-primary to-stp-primary-dark shadow-md backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 text-white">
         <Link to="/" className="flex items-center gap-2 text-lg font-semibold text-white">
           <img

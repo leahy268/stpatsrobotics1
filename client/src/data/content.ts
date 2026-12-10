@@ -9,7 +9,7 @@ export const navLinks: NavLink[] = [
   { id: "team", label: "Our Team", to: "/team" },
   { id: "innovation", label: "2026 Innovation", to: "/innovation" },
   { id: "robot", label: "Our Robot", to: "/robot" },
-  { id: "past-seasons", label: "Past Seasons", to: "/past-seasons" },
+  { id: "past-seasons", label: "Our History", to: "/past-seasons" },
   { id: "sponsors", label: "Our Sponsors", to: "/sponsors" },
   { id: "about", label: "About St Patrick's", to: "/about" },
   { id: "contact", label: "Contact Us", to: "/contact" }
@@ -92,7 +92,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Codes and constructs the robot so every mission run delivers high performance and reliability.",
     image: {
-      src: "/assets/team-maddox.jpg",
+      src: "/assets/maddoxyr10img.png",
       alt: "Maddox T working on the robot"
     }
   },
@@ -102,7 +102,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Oversees coordination, time management, and match strategy to keep the team operating smoothly.",
     image: {
-      src: "/assets/team-zachary.jpg",
+      src: "/assets/zachyr10img.png",
       alt: "Zachary L presenting project notes"
     }
   },
@@ -112,7 +112,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Drives the creative process, developing new solutions for team projects and presentations.",
     image: {
-      src: "/assets/team-logan.jpg",
+      src: "/assets/loganyr10img.png",
       alt: "Logan S showcasing a prototype"
     }
   },
@@ -122,7 +122,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Provides research and design expertise that refines the team's presentations and supporting materials.",
     image: {
-      src: "/assets/team-elessa.jpg",
+      src: "/assets/elessayr10img.png",
       alt: "Elessa S preparing presentation boards"
     }
   },
@@ -142,7 +142,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Focuses on navigation and obstacle challenges, ensuring the robot handles every course with precision.",
     image: {
-      src: "/assets/team-kyan.jpg",
+      src: "/assets/kyanyr10img.png",
       alt: "Kyan W aligning course elements"
     }
   },
@@ -152,7 +152,7 @@ export const teamMembers: TeamMember[] = [
     description:
       "Provides essential assistance and motivation that keeps the team energised throughout competition days.",
     image: {
-      src: "/assets/team-elijah.jpg",
+      src: "/assets/eliyr10img.png",
       alt: "Elijah J supporting team prep"
     }
   }
@@ -310,6 +310,19 @@ export const pastSeasons: PastSeason[] = [
       { src: "/assets/innovation-1.jpg", alt: "Team competing at the 2025 regional robotics competition in Mackay" },
       { src: "/assets/innovation-2.jpg", alt: "Team photo at the 2025 regional robotics competition in Mackay" }
     ]
+  },
+  {
+    year: "Beyond FLL",
+    title: "Other STEM Projects",
+    theme: "Hydraulics and STEM Challenges",
+    summary:
+      "Whilst working hard on First Lego League, members were also involved in other STEM projects like the Hydraulics program hosted at Whitsunday Anglican School.",
+    gallery: [
+      { src: "/assets/history-hydraulics.jpg", alt: "Three team members building a hydraulic arm at the Hydraulics program" },
+      { src: "/assets/history-stem-1.jpg", alt: "Team member holding trophies from the Whitsunday STEM Challenge" },
+      { src: "/assets/history-stem-2.jpg", alt: "Team member with a trophy and the Spirit Award from the Mackay Junior Robotics Competition" },
+      { src: "/assets/history-stem-3.jpg", alt: "Team member with a medal and the Spirit Award trophy" }
+    ]
   }
 ];
 
@@ -439,6 +452,10 @@ export const contactInfo: ContactInfo = {
   phone: "(07) 4994 8700",
   address: "St Patrick's College Mackay, 2 Gregory Street, Mackay QLD 4740",
   socials: [
+    {
+      label: "Instagram @spcmmirage",
+      href: "https://www.instagram.com/spcmmirage/"
+    },
     {
       label: "St Patrick's College Mackay",
       href: "https://www.stpats.qld.edu.au/"

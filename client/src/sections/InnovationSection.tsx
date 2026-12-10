@@ -3,9 +3,9 @@ import SectionHeading from "../components/SectionHeading";
 import { innovationProject } from "../data/content";
 
 const InnovationSection = () => (
-  <section id="innovation" className="bg-stp-cream">
+  <section id="innovation" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Innovation Project"
         title={innovationProject.title}
         description={innovationProject.summary}
@@ -27,10 +27,10 @@ const InnovationSection = () => (
         <div className="space-y-10" data-reveal>
           {innovationProject.story.map((block) => (
             <div key={block.heading}>
-              <h3 className="font-display text-xl font-semibold text-stp-dark">{block.heading}</h3>
+              <h3 className="font-display text-xl font-semibold text-white">{block.heading}</h3>
               <div className="mt-3 space-y-3">
                 {block.paragraphs.map((paragraph) => (
-                  <p key={paragraph} className="text-stone-700">
+                  <p key={paragraph} className="text-white/80">
                     {paragraph}
                   </p>
                 ))}
@@ -57,7 +57,7 @@ const InnovationSection = () => (
             <p className="text-sm uppercase tracking-[0.3em] text-stp-accent-dark">Keep exploring</p>
             <p className="mt-4 text-base text-stp-dark">{innovationProject.callout}</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <ButtonLink to="/past-seasons">Past Seasons</ButtonLink>
+              <ButtonLink to="/past-seasons">Our History</ButtonLink>
               <ButtonLink to="/contact" variant="secondary">
                 Partner with Us
               </ButtonLink>

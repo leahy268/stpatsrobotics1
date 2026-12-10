@@ -10,15 +10,15 @@ const MiningDetailPage = () => {
   }
 
   return (
-    <article className="bg-stp-cream">
-      <div className="h-24 bg-gradient-to-b from-stp-primary/10 to-transparent" />
+    <article className="bg-stp-navy">
+      <div className="h-24 bg-gradient-to-b from-stp-navy-deep to-transparent" />
 
       <div className="mx-auto max-w-3xl px-6 py-16">
         {/* Breadcrumb */}
         <nav className="mb-8 text-sm">
           <Link
             to="/indigenous-mining"
-            className="inline-flex items-center gap-1 text-stp-primary hover:underline"
+            className="inline-flex items-center gap-1 text-stp-accent hover:underline"
           >
             <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -29,10 +29,10 @@ const MiningDetailPage = () => {
 
         {/* Content */}
         <header>
-          <span className="text-sm font-medium uppercase tracking-wider text-stp-primary">
+          <span className="text-sm font-medium uppercase tracking-wider text-stp-accent">
             Indigenous Mining
           </span>
-          <h1 className="mt-2 font-display text-4xl font-bold text-stp-dark md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-bold text-white md:text-5xl">
             {insight.heading}
           </h1>
         </header>
@@ -50,19 +50,19 @@ const MiningDetailPage = () => {
                 />
               </div>
               {insight.image.alt && (
-                <figcaption className="mt-2 text-center text-xs text-stone-500">
+                <figcaption className="mt-2 text-center text-xs text-white/60">
                   {insight.image.alt}
                 </figcaption>
               )}
             </figure>
           )}
-          <p className="text-lg leading-relaxed text-stone-700">{insight.body}</p>
-          <p className="mt-6 text-base leading-relaxed text-stone-600">{insight.detail}</p>
+          <p className="text-lg leading-relaxed text-white/85">{insight.body}</p>
+          <p className="mt-6 text-base leading-relaxed text-white/75">{insight.detail}</p>
         </div>
 
         {/* Related insights */}
-        <aside className="mt-16 border-t border-stone-200 pt-10">
-          <h2 className="font-display text-xl font-semibold text-stp-dark">Explore more insights</h2>
+        <aside className="mt-16 border-t border-white/20 pt-10">
+          <h2 className="font-display text-xl font-semibold text-white">Explore more insights</h2>
           <ul className="mt-6 grid gap-4 sm:grid-cols-2">
             {miningInsights
               .filter((i) => i.id !== insight.id)

@@ -2,15 +2,15 @@ import SectionHeading from "../components/SectionHeading";
 import { aboutSection } from "../data/content";
 
 const AboutSection = () => (
-  <section id="about" className="bg-white">
+  <section id="about" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="About"
         title={aboutSection.title}
         description={aboutSection.paragraphs[0]}
       />
       <div className="mt-12 grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-        <div className="space-y-6 text-base text-stone-700" data-reveal>
+        <div className="space-y-6 text-base text-white/80" data-reveal>
           {aboutSection.paragraphs.slice(1).map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}

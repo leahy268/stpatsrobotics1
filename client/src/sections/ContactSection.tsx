@@ -2,9 +2,9 @@ import SectionHeading from "../components/SectionHeading";
 import { contactInfo } from "../data/content";
 
 const ContactSection = () => (
-  <section id="contact" className="bg-stp-cream">
+  <section id="contact" className="bg-stp-navy">
     <div className="mx-auto max-w-6xl px-6 py-24">
-      <SectionHeading
+      <SectionHeading tone="light"
         eyebrow="Contact"
         title={contactInfo.title}
         description={contactInfo.description}
@@ -55,8 +55,8 @@ const ContactSection = () => (
               ))}
             </ul>
           </div>
-          <p className="text-sm text-stone-500">
-            Built with respect for Indigenous knowledge and a commitment to inclusive STEM pathways.
+          <p className="text-sm text-white/70">
+            Committed to competing with respect and a devotion to building inclusive STEM pathways in Regional Queensland.
           </p>
         </div>
       </div>
